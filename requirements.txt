@@ -1,0 +1,9 @@
+# Requirements para backtest-winner
+
+MetaTrader5>=5.0.40.2
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+python-dotenv>=1.0
+plotly>=5.18
+backtesting>=2.3.0
